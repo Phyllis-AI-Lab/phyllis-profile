@@ -82,6 +82,8 @@
         }
 
         .expertise-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 40px; }
+        .expertise-grid.three { grid-template-columns: repeat(3, 1fr); }
+        @media (max-width: 1024px) { .expertise-grid.three { grid-template-columns: 1fr; } }
         .expertise-card { 
             background: white; 
             border: 1px solid #E2E8F0; 
@@ -235,11 +237,11 @@
                 我們先談「流程設計與風險控管」，再決定要放進什麼 AI 工具：
             </p>
 
-            <div class="expertise-grid">
+            <div class="expertise-grid three">
                 <div class="expertise-card">
                     <h3>💡 AI 導入診斷與藍圖</h3>
                     <p><strong>AI Readiness &amp; Roadmap</strong></p>
-                    <p>盤點業務需求、資料條件與流程瓶頸，評估導入效益、成本與風險，排定優先順序與試行範圍。</p>
+                    <p>盤點業務需求、資料條件與流程瓶頸，評估導入效益並排定優先順序與試行範圍，讓 AI 應用進入日常工作。</p>
                 </div>
                 <div class="expertise-card">
                     <h3>🤖 AI 工作流與應用建置</h3>
@@ -250,11 +252,6 @@
                     <h3>🧭 跨域專案統籌與交付</h3>
                     <p><strong>Cross-functional Delivery</strong></p>
                     <p>橋接業務、技術與使用者需求，將目標轉化為功能規格、里程碑與驗收標準，協助方案完成導入。</p>
-                </div>
-                <div class="expertise-card">
-                    <h3>🎓 企業培訓與導入陪跑</h3>
-                    <p><strong>Training &amp; Adoption Coaching</strong></p>
-                    <p>依主管與執行團隊的工作情境設計課程，結合實作、成果檢核與導入陪跑，讓學習成果進入日常工作。</p>
                 </div>
             </div>
         </div>
