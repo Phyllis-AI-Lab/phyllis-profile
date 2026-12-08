@@ -6,7 +6,7 @@
     <title>Phyllis Kuo - AI 決策架構顧問 | 架構先行，決策落地</title>
     <meta property="og:type" content="website">
     <meta property="og:title" content="Phyllis Kuo - AI 決策架構顧問 | 架構先行，決策落地">
-    <meta property="og:description" content="釐清企業 AI 導入需求，從需求診斷、方案設計到導入，協助團隊建立實際運用 AI 的能力">
+    <meta property="og:description" content="釐清企業 AI 導入需求，從需求診斷、方案設計到導入交接，讓團隊掌握 AI 的實際應用與持續改善方式">
     <meta property="og:image" content="profile.jpg">
     <style>
         /* --- 核心視覺重構：高階商務顧問風格 --- */
@@ -116,6 +116,13 @@
         .showcase-caption { flex: 1; min-width: 220px; }
         .showcase-caption h4 { color: #0F172A; font-size: 1.1em; margin-bottom: 10px; font-weight: 700; }
         .showcase-note { font-size: 0.9em; color: #94A3B8; }
+        .zoom-link { display: block; max-width: 320px; width: 100%; text-decoration: none; cursor: zoom-in; }
+        .zoom-hint { display: block; margin-top: 8px; font-size: 0.9em; color: #2563EB; font-weight: 600; text-align: center; }
+        .lightbox { display: none; position: fixed; inset: 0; z-index: 1000; background: rgba(15, 23, 42, 0.97); padding: 24px; overflow: auto; cursor: zoom-out; text-decoration: none; }
+        .lightbox:target { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; }
+        .lightbox img { width: 100%; max-width: 900px; height: auto; border-radius: 12px; margin: auto 0 0; }
+        .lightbox-close { color: #E2E8F0; font-size: 0.95em; margin: 14px 0 auto; }
+        .value-prop p + p { margin-top: 12px; }
         .podcast-embed { margin-top: 15px; border-radius: 12px; width: 100%; max-width: 640px; height: 152px; border: 0; }
         .project-list li { margin-bottom: 12px; }
         
@@ -153,7 +160,20 @@
             .profile-text { text-align: center; }
             .profile-text .tagline { border-left: none; border-top: 2px solid #3B82F6; padding-left: 0; padding-top: 15px; }
             .profile-text h1 { font-size: 2.5em; } 
-            .section { padding: 40px 25px; } 
+            .container { padding: 10px; }
+            header { padding: 48px 18px; border-radius: 18px; margin-bottom: 24px; }
+            .profile-image { width: 200px; height: 200px; }
+            .section { padding: 30px 16px; margin-bottom: 24px; border-radius: 16px; }
+            .section h2 { font-size: 1.6em; margin-bottom: 24px; }
+            .project-card { padding: 24px 16px; border-radius: 12px; }
+            .project-card h3 { font-size: 1.2em; }
+            .expertise-card { padding: 26px 18px; }
+            .expertise-grid { gap: 18px; margin-top: 24px; }
+            .highlight-box { padding: 20px 16px; margin: 24px 0; }
+            .philosophy-section { padding: 48px 18px; border-radius: 18px; }
+            .cta-section { padding: 48px 18px; border-radius: 18px; }
+            .cta-button { padding: 16px 32px; }
+            .showcase img, .zoom-link { max-width: 100%; } 
             .expertise-grid { grid-template-columns: 1fr; } 
             .philosophy-section blockquote { font-size: 1.3em; } 
         }
@@ -171,7 +191,8 @@
                     <div class="subtitle">AI 決策架構顧問<br>工作流設計 ｜ 跨域專案統籌 ｜ 企業數位轉型</div>
 
                     <div class="value-prop">
-                        釐清企業 AI 導入需求，將內容、知識與日常作業轉化為可執行、可驗收、可持續改善的工作流程，從需求診斷、方案設計到導入，協助團隊建立實際運用 AI 的能力
+                        <p>釐清企業 AI 導入需求，將內容、知識與日常作業轉化為可執行、可驗收的工作流程</p>
+                        <p>從需求診斷、方案設計到導入交接，讓團隊掌握 AI 的實際應用與持續改善方式</p>
                     </div>
 
                     <div class="tagline">
@@ -261,19 +282,26 @@
             <p class="intro-text">以下為我自建並實際運作的 AI 應用，示範同一套方法如何落在不同商業場景：</p>
             <div class="project-grid">
 
-                <div class="project-card">
+                <div class="project-card" id="radar-card">
                     <span class="project-tag">自建應用</span>
                     <span class="project-tag">輿情監測</span>
                     <h3>【輿情雷達】選題與議題監測系統</h3>
                     <p>結合新聞編輯台判斷經驗與 AI 工作流，將政治、財經、國際三大領域的熱門議題分群，每日整理成議題早、晚報，並標示情緒走向、查證狀態與切入角度，協助團隊判斷選題與議題風險。</p>
                     <div class="showcase">
-                        <img src="opinion-radar.jpg" alt="輿情雷達早報介面展示，部分內容已遮蔽" loading="lazy">
+                        <a href="#radar-zoom" class="zoom-link" aria-label="放大查看輿情雷達介面">
+                            <img src="opinion-radar.jpg" alt="輿情雷達早報介面展示，部分內容已遮蔽" loading="lazy">
+                            <span class="zoom-hint">🔍 點擊查看介面細節</span>
+                        </a>
                         <div class="showcase-caption">
                             <h4>從資訊整理到人工覆核</h4>
                             <p>自動彙整公開討論、依熱度排序並標示議題分類與查核狀態，協助編輯與決策者安排查證優先順序。對外發布前，由專業人員覆核。</p>
                             <p class="showcase-note">介面展示，部分內容已遮蔽。</p>
                         </div>
                     </div>
+                    <a href="#radar-card" class="lightbox" id="radar-zoom" aria-label="關閉放大圖">
+                        <img src="opinion-radar-full.jpg" alt="輿情雷達早報介面展示（放大），部分內容已遮蔽" loading="lazy">
+                        <span class="lightbox-close">✕ 點擊任意處關閉</span>
+                    </a>
                 </div>
 
                 <div class="project-card">
@@ -302,7 +330,7 @@
                     <span class="project-tag">自建應用</span>
                     <span class="project-tag">商業級 AI Agent</span>
                     <h3>【風控防護網】智能旅遊商務開發架構</h3>
-                    <p>在真實商業應用中落實架構規範：以「動態預算防護網」調節流量高峰，將影像處理轉移至 Client 端以降低伺服器負載，並透過結構化資料來源、規則檢核與例外處理，降低匯率及資料生成錯誤的風險。</p>
+                    <p>以商業應用需求為設計前提，納入成本控制、資料檢核與例外處理機制。實作「動態預算防護網」調節流量高峰，將影像處理轉移至 Client 端以降低伺服器負載，並透過結構化資料來源與規則檢核，降低匯率及資料生成錯誤的風險。</p>
                 </div>
 
             </div>
@@ -315,7 +343,7 @@
                 先把決策的邏輯想清楚，AI 才能替組織做對的事。」
             </blockquote>
             <p style="font-size: 1.15em; line-height: 1.8; max-width: 800px; margin: 0 auto; color: #CBD5E1;">
-                技術換代極快，今天學會的工具，明天就可能被取代。能長久留在組織裡的，是一套看得懂、接得住、能持續迭代的決策架構。媒體、政府與科技產業的歷練，讓我習慣先釐清誰在做決定、依據什麼做決定，再讓 AI 擔任「數位幕僚」，判斷交由專業定錨。
+                技術換代極快，今天學會的工具，明天就可能被取代。能長久留在組織裡的，是一套看得懂、接得住、能持續迭代的決策架構。媒體、政府與科技產業的歷練，讓我習慣先釐清誰在做決定、依據什麼做決定，再讓 AI 擔任「數位幕僚」，關鍵判斷由專業人員把關。
             </p>
         </div>
 
