@@ -109,6 +109,12 @@
         .project-tag { display: inline-block; background: #E0F2FE; color: #0369A1; padding: 6px 14px; border-radius: 20px; font-size: 0.85em; margin-right: 10px; margin-bottom: 15px; font-weight: 600;}
         .project-card p { color: #475569; line-height: 1.8; margin-bottom: 15px; }
         .project-list { margin-top: 15px; padding-left: 20px; color: #475569; }
+        .showcase { display: flex; gap: 28px; align-items: flex-start; flex-wrap: wrap; margin-top: 20px; }
+        .showcase img { width: 100%; max-width: 320px; border-radius: 12px; border: 1px solid #E2E8F0; display: block; }
+        .showcase-caption { flex: 1; min-width: 220px; }
+        .showcase-caption h4 { color: #0F172A; font-size: 1.1em; margin-bottom: 10px; font-weight: 700; }
+        .showcase-note { font-size: 0.9em; color: #94A3B8; }
+        .podcast-embed { margin-top: 15px; border-radius: 12px; width: 100%; max-width: 640px; height: 152px; border: 0; }
         .project-list li { margin-bottom: 12px; }
         
         .philosophy-section { 
@@ -263,6 +269,14 @@
                     <span class="project-tag">輿情監測</span>
                     <h3>【輿情雷達】選題與議題監測系統</h3>
                     <p>結合新聞編輯台判斷經驗與 AI 工作流，將政治、財經、國際三大領域的熱門議題分群，每日整理成議題早、晚報，並標示情緒走向、查證狀態與切入角度，協助團隊判斷選題與議題風險。</p>
+                    <div class="showcase">
+                        <img src="opinion-radar.jpg" alt="輿情雷達早報介面展示，部分內容已遮蔽" loading="lazy">
+                        <div class="showcase-caption">
+                            <h4>輿情雷達｜從資訊整理到人工覆核</h4>
+                            <p>自動彙整公開討論、依熱度排序並標示議題分類與查核狀態，協助編輯與決策者安排查證優先順序。對外發布前，由專業人員覆核。</p>
+                            <p class="showcase-note">介面展示，部分內容已遮蔽。</p>
+                        </div>
+                    </div>
                 </div>
 
                 <div class="project-card">
@@ -270,6 +284,7 @@
                     <span class="project-tag">AI 語音內容產線</span>
                     <h3>【聲音內容產線】Minimax 雙克隆擬真 Podcast 系統</h3>
                     <p>整合腳本生成、雙聲線語音合成與混音流程，並以自創「三明治混音法」調整段落、節奏及音樂配置，改善長篇 AI 語音的聆聽體驗。</p>
+                    <iframe class="podcast-embed" src="https://open.spotify.com/embed/episode/1QJE20t6duhMMioFxgkSY4?utm_source=generator" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Podcast 單集試聽"></iframe>
                 </div>
 
                 <div class="project-card">
